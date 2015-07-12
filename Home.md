@@ -1,7 +1,7 @@
 Start Development
 =================
 
-To start you need to `install` all the dependencies inside `bower.json` and `package.json` files.
+To start you need to `install` all the dependencies inside `bower.json` and `package.json` files which inside `/static` folder.
 ```sh
 #this command is to install everything inside `bower.json` file.
 bower update
